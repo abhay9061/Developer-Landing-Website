@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html,
+body {
+    line-height: 1.4;
+    font-weight: 300;
+}
+
+.hero_section {
+    background-image: url("/images/background.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.text_container {
+    color: white;
+    width: 900px;
+    margin: auto;
+    padding-left: 55px;
+    padding-top: 64px;
+    text-align: start;
+
+}
+
+.lg_text {
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.black_box {
+    background-color: black;
+    padding: 25px;
+}
+
+.black_box h2 {
+    color: white;
+    text-align: center;
+    font-size: 62px;
+    font-weight: 100;
+}
+
+.black_box span {
+    font-size: larger;
+    font-weight: 300;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.work {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 0;
+}
+
+.card {
+    margin-top: 40px;
+    max-width: 320px;
+    height: 400px;
+    border-radius: 20px;
+    box-shadow: 4px 5px 5px rgba(1, 1, 1, 0.3);
+    transition: 0.2s ease-in-out;
+}
+
+.grid_content {
+    display: flex;
+    justify-content: center;
+}
+
+.img_content {
+    padding: 10px;
+}
+
+.img_content h3 {
+    padding: 10px;
+    text-align: start;
+    margin-right: 100px;
+}
+
+.img_content p {
+    margin-left: 4px;
+}
+
+.card:hover {
+    transform: scale(1.04);
+    transition: 0.2s ease-in-out;
+}
+
+.bottom_section {
+    display: flex;
+    margin-top: 40px;
+}
+
+.contact {
+    background-color: #515603;
+}
+
+.about {
+    background-color: #722300;
+}
+
+.contact,
+.about {
+    min-height: 300px;
+    padding: 32px;
+    color: white;
+}
+
+.contact p,
+.about p {
+    margin-bottom: 20px;
+}
+
+.contact h2,
+.about h2 {
+    font-size: 50px;
+    font-weight: 300;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px;
+}
+
+@media (max-width:786px) {
+    .hero_section {
+        min-height: 50vh;
+
+    }
+
+    .text_container {}
+}
